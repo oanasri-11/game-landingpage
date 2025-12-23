@@ -1,0 +1,150 @@
+.header{
+background-color: rgb(234, 5, 5);
+display: flex;
+padding: 10px;
+justify-content: space-between;
+align-items: center;
+padding:10px 50px ;
+
+}
+body{
+  margin:0;
+  font-family: 'Google Sans', sans-serif;
+
+}
+.logo{
+  
+  width: 100px;
+}
+.link{
+  color: white;
+  padding: 0px 25px;
+  text-decoration: none;
+  border-radius: 15px;
+}
+.link:hover{
+  color: rgb(209, 21, 21);
+  background-color: rgb(230, 236, 236);
+}
+.button{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  color: white;
+background-color: rgb(4, 4, 29);
+
+}
+.button:hover{
+  background-color: rgb(12, 12, 112);
+  cursor: pointer;
+  border: none;
+}
+.middle{
+  background-color: rgb(234, 5, 5);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 50px ;
+  align-items: center;
+  color: white;
+  border-radius: 0px 0px 50px 50px;
+}
+.search input{
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  height: 30px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.search button{
+  border-radius: 50px;
+  border: none;
+  height: 30px;
+  background-color: rgb(4, 4, 29);
+  color: white;
+  padding: 0px 10px;
+  position: absolute;
+}
+.search button:hover{
+  background-color: rgb(12, 12, 112);
+  cursor: pointer;
+}
+.img2{
+  border-radius: 20px;
+  width: 500px;
+}
+.left{
+  width: 400px;
+}
+.trend button{
+  border: none;
+  background-color: rgb(1, 11, 50);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+}
+.trend button:hover{
+  background-color: rgb(12, 12, 112);
+  cursor: pointer;
+}
+.footer{
+padding: 25px 50px;
+
+
+
+}
+.trend{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.footer span{
+  color:rgb(12, 12, 112);
+}
+.trend h1{
+  margin-top: 0px;
+  
+ 
+}
+.img3{
+  width: 90%;
+  border-radius: 20px;
+  border-radius: 50px;
+}
+.card-info{
+  display: flex;
+  justify-content: space-between;
+  background-color: #EEEEEE;
+  padding: 5px 25px;
+  align-items: center;
+  
+}
+.images{
+  width: 50px;
+  justify-content: space-between;
+
+}
+.card{
+  width: 300px;
+  background-color: #EEEEEE;
+  border-radius: 20px;
+}
+.trend-cards{
+  display: flex;
+  gap:15px;
+}
+
+.img4{
+  width: 80%;
+  border-radius: 20px;
+  border-radius: 50px;
+  width: 200px;
+}
+.img5{
+  width: 80%;
+  border-radius: 20px;
+  border-radius: 50px;
+  width: 300px;
+}
